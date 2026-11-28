@@ -263,14 +263,7 @@ describe("Instance Dashboard: Resource Threshold Alerts", () => {
 
 describe("Instance Dashboard: Event Timeline", () => {
   type EventType =
-    | "DEPLOY"
-    | "REDEPLOY"
-    | "CONNECT"
-    | "DISCONNECT"
-    | "BACKUP"
-    | "SUSPEND"
-    | "RESUME"
-    | "ERROR";
+    "DEPLOY" | "REDEPLOY" | "CONNECT" | "DISCONNECT" | "BACKUP" | "SUSPEND" | "RESUME" | "ERROR";
 
   interface TimelineEvent {
     id: string;

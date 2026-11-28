@@ -22,11 +22,7 @@ type BudgetPeriod = "DAILY" | "WEEKLY" | "MONTHLY";
 type BudgetAlertThreshold = 50 | 75 | 80 | 90 | 100;
 type CostAnomalyStatus = "DETECTED" | "ACKNOWLEDGED" | "RESOLVED";
 type OptimizationAction =
-  | "SUSPEND_IDLE"
-  | "DOWNSIZE"
-  | "RIGHTSIZE"
-  | "SWITCH_PROVIDER"
-  | "REMOVE_UNUSED";
+  "SUSPEND_IDLE" | "DOWNSIZE" | "RIGHTSIZE" | "SWITCH_PROVIDER" | "REMOVE_UNUSED";
 
 interface CostEntry {
   id: string;

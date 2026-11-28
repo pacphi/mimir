@@ -17,13 +17,7 @@ export type ProviderId =
 
 /** Map UI composite IDs to API-level provider names */
 export type ApiProvider =
-  | "fly"
-  | "docker"
-  | "devpod"
-  | "e2b"
-  | "runpod"
-  | "northflank"
-  | "kubernetes";
+  "fly" | "docker" | "devpod" | "e2b" | "runpod" | "northflank" | "kubernetes";
 
 export function toApiProvider(id: ProviderId): ApiProvider {
   if (id.startsWith("devpod-")) return "devpod";

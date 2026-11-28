@@ -17,13 +17,7 @@ import { describe, it, expect } from "vitest";
 // ─────────────────────────────────────────────────────────────────────────────
 
 type InstanceStatus =
-  | "RUNNING"
-  | "STOPPED"
-  | "DEPLOYING"
-  | "DESTROYING"
-  | "SUSPENDED"
-  | "ERROR"
-  | "UNKNOWN";
+  "RUNNING" | "STOPPED" | "DEPLOYING" | "DESTROYING" | "SUSPENDED" | "ERROR" | "UNKNOWN";
 
 interface FleetInstance {
   id: string;

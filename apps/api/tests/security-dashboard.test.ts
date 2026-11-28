@@ -20,12 +20,7 @@ import { describe, it, expect } from "vitest";
 type CvssScore = number; // 0.0 - 10.0
 type CvsSeverity = "CRITICAL" | "HIGH" | "MEDIUM" | "LOW" | "INFORMATIONAL" | "NONE";
 type VulnerabilityStatus =
-  | "OPEN"
-  | "ACKNOWLEDGED"
-  | "PATCHING"
-  | "FIXED"
-  | "ACCEPTED_RISK"
-  | "FALSE_POSITIVE";
+  "OPEN" | "ACKNOWLEDGED" | "PATCHING" | "FIXED" | "ACCEPTED_RISK" | "FALSE_POSITIVE";
 type SecretType = "API_KEY" | "TOKEN" | "PASSWORD" | "CERTIFICATE" | "SSH_KEY" | "GENERIC";
 type SecretScanStatus = "DETECTED" | "REVOKED" | "ROTATED" | "FALSE_POSITIVE";
 type SbomFormat = "SPDX" | "CycloneDX";

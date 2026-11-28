@@ -134,15 +134,12 @@ describe("Log Aggregation: WebSocket Ingestion", () => {
   });
 
   it("batch ingestion handles up to 1000 lines per message", () => {
-    const lines = Array.from(
-      { length: 1000 },
-      (_, i): LogLinePayload => ({
-        level: "info",
-        message: `Log line ${i}`,
-        source: "agent",
-        ts: Date.now(),
-      }),
-    );
+    const lines = Array.from({ length: 1000 }, (_, i): LogLinePayload => ({
+      level: "info",
+      message: `Log line ${i}`,
+      source: "agent",
+      ts: Date.now(),
+    }));
     const batch: LogBatchPayload = { lines };
     expect(batch.lines).toHaveLength(1000);
   });

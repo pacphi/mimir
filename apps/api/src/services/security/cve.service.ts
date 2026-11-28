@@ -128,21 +128,19 @@ export async function detectVulnerabilities(
     const batchResults = await Promise.all(
       batch.map(async (pkg) => {
         const vulns = await queryOsvForPackage(pkg);
-        return vulns.map(
-          (vuln): DetectedVulnerability => ({
-            cveId: extractCveId(vuln),
-            osvId: vuln.id,
-            packageName: pkg.name,
-            packageVersion: pkg.version,
-            ecosystem: pkg.ecosystem,
-            severity: mapSeverity(vuln),
-            cvssScore: vuln.database_specific?.cvss?.score,
-            title: vuln.summary ?? vuln.id,
-            description: vuln.details ?? vuln.summary ?? "No description available.",
-            fixVersion: extractFixVersion(vuln, pkg.ecosystem),
-            references: (vuln.references ?? []).map((r) => r.url),
-          }),
-        );
+        return vulns.map((vuln): DetectedVulnerability => ({
+          cveId: extractCveId(vuln),
+          osvId: vuln.id,
+          packageName: pkg.name,
+          packageVersion: pkg.version,
+          ecosystem: pkg.ecosystem,
+          severity: mapSeverity(vuln),
+          cvssScore: vuln.database_specific?.cvss?.score,
+          title: vuln.summary ?? vuln.id,
+          description: vuln.details ?? vuln.summary ?? "No description available.",
+          fixVersion: extractFixVersion(vuln, pkg.ecosystem),
+          references: (vuln.references ?? []).map((r) => r.url),
+        }));
       }),
     );
     results.push(...batchResults.flat());

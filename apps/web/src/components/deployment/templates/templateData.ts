@@ -1,10 +1,5 @@
 export type TemplateCategory =
-  | "ml-ai"
-  | "full-stack"
-  | "systems"
-  | "enterprise"
-  | "cloud-native"
-  | "data-engineering";
+  "ml-ai" | "full-stack" | "systems" | "enterprise" | "cloud-native" | "data-engineering";
 
 // Structurally compatible with DeploymentTemplate from @mimir/shared.
 // When that package is added as a web app dependency, this can be replaced with:

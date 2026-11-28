@@ -2,12 +2,7 @@
 // Both the API (Node.js) and the web frontend consume these.
 
 export type InstanceStatus =
-  | "RUNNING"
-  | "STOPPED"
-  | "DEPLOYING"
-  | "DESTROYING"
-  | "ERROR"
-  | "UNKNOWN";
+  "RUNNING" | "STOPPED" | "DEPLOYING" | "DESTROYING" | "ERROR" | "UNKNOWN";
 
 export type Provider = "fly" | "docker" | "devpod" | "e2b" | "kubernetes" | "runpod" | "northflank";
 

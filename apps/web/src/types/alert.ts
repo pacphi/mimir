@@ -42,11 +42,7 @@ export interface CostCondition {
 }
 
 export type AlertConditions =
-  | ThresholdCondition
-  | AnomalyCondition
-  | LifecycleCondition
-  | SecurityCondition
-  | CostCondition;
+  ThresholdCondition | AnomalyCondition | LifecycleCondition | SecurityCondition | CostCondition;
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Alert Rule
@@ -179,10 +175,7 @@ export interface InAppChannelConfig {
 }
 
 export type ChannelConfig =
-  | WebhookChannelConfig
-  | SlackChannelConfig
-  | EmailChannelConfig
-  | InAppChannelConfig;
+  WebhookChannelConfig | SlackChannelConfig | EmailChannelConfig | InAppChannelConfig;
 
 export interface NotificationChannel {
   id: string;

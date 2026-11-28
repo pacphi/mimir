@@ -1,12 +1,7 @@
 export type TaskStatus = "ACTIVE" | "PAUSED" | "DISABLED";
 
 export type ExecutionStatus =
-  | "PENDING"
-  | "RUNNING"
-  | "SUCCESS"
-  | "FAILED"
-  | "SKIPPED"
-  | "TIMED_OUT";
+  "PENDING" | "RUNNING" | "SUCCESS" | "FAILED" | "SKIPPED" | "TIMED_OUT";
 
 export interface ScheduledTask {
   id: string;
